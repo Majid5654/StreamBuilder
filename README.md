@@ -8,6 +8,6 @@ Step 3 defines how the stream produces data. Inside the getNumbers() method, the
 
 Step 7 is responsible for listening to the stream and updating the UI every time a new number arrives. The StreamBuilder subscribes to the numberStream, and every time the stream emits a value, Flutter rebuilds the widget inside the builder function. If the snapshot contains data (snapshot.hasData), it shows the current number on the screen in a large font size. If there is an error, it prints “Error!”, and if there is no data at all, it returns an empty widget. This step ensures that every new random number from Step 3 is immediately displayed in the app interface.
 
-- Capture your practical results in GIF format and attach them to the README.
+- Capture your practical results in GIF format and attach them to the README..
 
   ![result](IMG/1.gif)
